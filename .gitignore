@@ -1,0 +1,5 @@
+source/build/
+source/codec/
+source/toolchain/
+__pycache__/
+*.py[cod]
